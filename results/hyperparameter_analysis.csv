@@ -1,0 +1,5 @@
+Analysis,Parameter,Accuracy
+batch_size,bs_8,0.5464601769911505
+batch_size,bs_16,0.5796460176991151
+batch_size,bs_32,0.6106194690265486
+batch_size,bs_64,0.6261061946902655

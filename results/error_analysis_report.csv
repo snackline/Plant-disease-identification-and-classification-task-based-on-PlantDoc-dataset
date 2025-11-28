@@ -1,0 +1,25 @@
+Class,Total_Errors,Main_Confused_With,Main_Confusion_Count
+tomato leaf mosaic virus,9,tomato mold leaf,5
+cherry leaf,7,apple leaf,3
+leaf blight of corn,7,Corn Gray leaf spot,7
+tomato leaf bacterial spot,7,Tomato Septoria leaf spot,4
+apple leaf,5,bell pepper leaf spot,1
+bell pepper leaf spot,5,tomato mold leaf,2
+apple rust leaf,4,apple leaf,1
+Apple Scab Leaf,4,tomato mold leaf,2
+bell pepper leaf,4,tomato mold leaf,2
+Potato leaf late blight,4,tomato leaf late blight,3
+tomato leaf,4,tomato mold leaf,2
+tomato leaf late blight,4,tomato mold leaf,1
+blueberry leaf,3,soyabean leaf,1
+Corn Gray leaf spot,3,leaf blight of corn,3
+Potato leaf early blight,3,Tomato Early blight leaf,2
+soyabean leaf,3,blueberry leaf,2
+Tomato Septoria leaf spot,3,tomato mold leaf,2
+corn rust leaf,2,Corn Gray leaf spot,2
+grape leaf black rot,2,Tomato Septoria leaf spot,1
+Tomato Early blight leaf,2,tomato mold leaf,1
+peach leaf,1,apple leaf,1
+Squash Powdery mildew leaf,1,tomato mold leaf,1
+tomato leaf yellow virus,1,Tomato Septoria leaf spot,1
+tomato mold leaf,1,corn rust leaf,1

@@ -1,0 +1,11 @@
+true_class,predicted_class,error_count,true_class_total
+leaf blight of corn,Corn Gray leaf spot,7,12
+tomato leaf mosaic virus,tomato mold leaf,5,10
+tomato leaf bacterial spot,Tomato Septoria leaf spot,4,10
+cherry leaf,apple leaf,3,10
+Corn Gray leaf spot,leaf blight of corn,3,3
+Potato leaf late blight,tomato leaf late blight,3,7
+Apple Scab Leaf,tomato mold leaf,2,10
+bell pepper leaf,tomato mold leaf,2,7
+bell pepper leaf spot,tomato mold leaf,2,9
+bell pepper leaf spot,Tomato Septoria leaf spot,2,9
